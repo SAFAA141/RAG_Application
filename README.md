@@ -23,9 +23,7 @@ Instead of relying only on the language model's internal knowledge, the applicat
 - LangChain
 - ChromaDB
 - Hugging Face Embeddings
-- OpenAI API
 - Ollama (Llama 3.1)
-- Streamlit
 
 ## Project Structure
 
